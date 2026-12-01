@@ -1,204 +1,227 @@
-# ECU Tuning Hizmetleri / ECU Tuning Services
+<div align="center">
 
-> Profesyonel ECU tuning, chip tuning ve motor yazılım güncelleme hizmetlerinin tam kataloğu.
-> Complete catalog of professional ECU tuning, chip tuning and engine remapping services.
+# 🔧 ECU Tuning Hizmetleri
+### Profesyonel Chip Tuning & Motor Yazılım Güncelleme
 
-🌐 [tunning.dev.tc](https://tunning.dev.tc) | 📧 tunning.dev.tc@gmail.com
+[![GitHub stars](https://img.shields.io/github/stars/Ecu-Tuning/ecu-tuning-hizmetleri?style=for-the-badge&color=yellow)](https://github.com/Ecu-Tuning/ecu-tuning-hizmetleri/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Ecu-Tuning/ecu-tuning-hizmetleri?style=for-the-badge&color=blue)](https://github.com/Ecu-Tuning/ecu-tuning-hizmetleri/network)
+[![GitHub issues](https://img.shields.io/github/issues/Ecu-Tuning/ecu-tuning-hizmetleri?style=for-the-badge&color=red)](https://github.com/Ecu-Tuning/ecu-tuning-hizmetleri/issues)
+[![Website](https://img.shields.io/badge/website-tunning.dev.tc-purple?style=for-the-badge)](https://tunning.dev.tc)
+[![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 
----
+**[🌐 tunning.dev.tc](https://tunning.dev.tc)** &nbsp;|&nbsp; **[📧 Fiyat Al](mailto:tunning.dev.tc@gmail.com)** &nbsp;|&nbsp; **[❓ Soru Sor](https://github.com/Ecu-Tuning/ecu-tuning-hizmetleri/issues/new)**
 
-## 📋 İçindekiler / Contents
-
-- [Stage 1 — Yazılım Optimizasyonu](#stage-1)
-- [Stage 2 — Performans Paketi](#stage-2)
-- [Stage 3 — Yarış Paketi](#stage-3)
-- [Dizel Özel Hizmetler](#dizel-hizmetler)
-- [Özel Hizmetler / Custom Services](#özel-hizmetler)
-- [Fiyatlandırma / Pricing](#fiyatlandırma)
-- [Sık Sorulan Sorular / FAQ](#sss)
+</div>
 
 ---
 
-## Stage 1
+## 🎯 Hizmetlerimiz / Our Services
 
-**Tanım:** Stok donanımla uyumlu yazılım optimizasyonu. Herhangi bir mekanik modifikasyon gerektirmez.
-
-**Definition:** Software optimization compatible with stock hardware. No mechanical modifications required.
-
-### Neler Dahil / What's Included
-
-| Parametre | Açıklama / Description |
-|-----------|------------------------|
-| Boost basıncı optimizasyonu | Turbo boost pressure mapping |
-| Yakıt haritası düzenleme | Fuel map adjustment |
-| Ateşleme avansı | Ignition timing optimization |
-| Tork limiti kaldırma | Torque limiter removal |
-| RPM limiti ayarı | RPM limiter adjustment |
-| Launch control aktivasyonu | Launch control activation |
-
-### Tipik Kazanımlar / Typical Gains
-
-| Motor Tipi | Güç Artışı | Tork Artışı |
-|-----------|-----------|------------|
-| Dizel 4 silindır | +20–40 HP | +50–80 Nm |
-| Dizel 6 silindır | +30–60 HP | +80–130 Nm |
-| Benzin Turbolu  | +25–50 HP | +50–100 Nm |
-| Benzin Atmosferik | +5–15 HP | +10–25 Nm |
+| Hizmet | Kısa Açıklama | Fiyat Aralığı |
+|--------|--------------|---------------|
+| ⚡ Stage 1 | Stok donanım, yazılım optimizasyonu | 3.000–6.000 ₺ |
+| 🚀 Stage 2 | Mod sonrası harita güncellemesi | 5.000–9.000 ₺ |
+| 🏁 Stage 3 | Tam yarış paketi | 10.000–25.000 ₺ |
+| 🔇 DPF Off | Partikül filtresi çözümü | 2.500–4.500 ₺ |
+| 💨 EGR Off | EGR sistemi devre dışı | 1.500–3.000 ₺ |
+| 🔵 AdBlue Off | AdBlue sistemi çözümü | 2.000–4.000 ₺ |
+| 🎮 DSG/S-Tronic | Şanzıman haritası | 2.000–4.000 ₺ |
+| 🔊 Pop & Bang | Egzoz patlaması haritası | 1.500–3.000 ₺ |
+| 🏎️ Launch Control | Hızlı start aktivasyonu | 1.000–2.500 ₺ |
+| 🔕 Auto Start/Stop Off | Otomatik dur/kalk devre dışı | 500–1.500 ₺ |
 
 ---
 
-## Stage 2
+## ⚡ Stage 1 — Yazılım Optimizasyonu
 
-**Tanım:** Performans hava filtresi, spor egzoz veya intercooler değişimi sonrası uygulanan harita güncellemesi.
+> Stok donanımla uyumlu, herhangi bir mekanik modifikasyon gerektirmeyen yazılım optimizasyonu.
 
-**Definition:** Map update applied after performance air filter, sport exhaust or intercooler upgrade.
+### Neler Dahil?
+- ✅ Boost basıncı optimizasyonu
+- ✅ Yakıt haritası düzenleme
+- ✅ Ateşleme avansı optimizasyonu
+- ✅ Tork limiti kaldırma
+- ✅ RPM sınırı ayarı
+- ✅ Launch control aktivasyonu (uyumlu araçlarda)
+- ✅ Orijinal yazılım yedeği
 
-### Gerekli Modifikasyonlar / Required Modifications
+### Tipik Kazanımlar
 
+| Motor Tipi | +HP | +Nm |
+|-----------|-----|-----|
+| Dizel 4 silindır | +20–40 | +50–80 |
+| Dizel 6 silindır | +30–60 | +80–130 |
+| Benzin Turbolu   | +25–50 | +50–100 |
+| Benzin Atmosferik | +5–15 | +10–25 |
+
+**Fiyat:** 3.000–6.000 ₺ | 90–180 €
+
+---
+
+## 🚀 Stage 2 — Performans Paketi
+
+> Performans hava filtresi, spor egzoz veya intercooler değişimi sonrası uygulanan harita güncellemesi.
+
+### Gerekli Modifikasyonlar
 - ✅ Performans hava filtresi (K&N, BMC veya eşdeğeri)
-- ✅ Spor downpipe / katalizör değişimi (opsiyonel ama önerilir)
-- ✅ Büyütülmüş intercooler (turbo modeller için önerilir)
-- ✅ Güçlendirilmiş yakıt pompası (yüksek güç talebinde)
+- ✅ Spor downpipe (opsiyonel ama önerilir)
+- ✅ Büyütülmüş intercooler (turbo modeller için)
+- ⚠️ Güçlendirilmiş yakıt pompası (yüksek güç talebinde)
 
-### Tipik Kazanımlar / Typical Gains
+### Tipik Kazanımlar
 
-| Motor Tipi | Güç Artışı | Tork Artışı |
-|-----------|-----------|------------|
-| Dizel 4 silindır | +40–70 HP | +90–140 Nm |
-| Dizel 6 silindır | +60–100 HP | +130–200 Nm |
-| Benzin Turbolu  | +50–90 HP | +90–160 Nm |
+| Motor Tipi | +HP | +Nm |
+|-----------|-----|-----|
+| Dizel 4 silindır | +40–70 | +90–140 |
+| Dizel 6 silindır | +60–100 | +130–200 |
+| Benzin Turbolu   | +50–90 | +90–160 |
+
+**Fiyat:** 5.000–9.000 ₺ | 150–270 €
 
 ---
 
-## Stage 3
+## 🏁 Stage 3 — Yarış Paketi
 
-**Tanım:** Yüksek performanslı turbo, intercooler, enjektör ve yakıt sistemi değişimi sonrası tam yarış ayarı.
+> Yüksek performanslı turbo, intercooler, enjektör ve yakıt sistemi değişimi sonrası tam yarış ayarı.
 
-**Definition:** Full race setup after high-performance turbo, intercooler, injector and fuel system upgrade.
-
-### Gerekli Modifikasyonlar / Required Modifications
-
-- ✅ Büyütülmüş turboşarjer (orijinalin %20–60 üzeri kapasite)
+### Gerekli Modifikasyonlar
+- ✅ Büyütülmüş turboşarjer
 - ✅ Front mount intercooler (FMIC)
-- ✅ Yüksek akışlı enjektörler (minimum %20 büyük)
+- ✅ Yüksek akışlı enjektörler
 - ✅ Yüksek basınçlı yakıt pompası
 - ✅ Güçlendirilmiş şanzıman (önerilir)
-- ✅ Güçlendirilmiş kavrama / debriyaj
-- ✅ Brembo veya eşdeğeri fren sistemi (güvenlik)
+- ✅ Güçlendirilmiş kavrama
+- ✅ Upgrade fren sistemi (güvenlik)
 
-### Tipik Kazanımlar / Typical Gains
+### Tipik Kazanımlar
 
-| Motor Tipi | Güç Artışı | Tork Artışı |
-|-----------|-----------|------------|
-| Benzin Turbolu 4 cyl | +100–200 HP | +200–350 Nm |
-| Benzin Turbolu 6 cyl | +150–300 HP | +300–500 Nm |
+| Motor Tipi | +HP | +Nm |
+|-----------|-----|-----|
+| Benzin 4 silindır | +100–200 | +200–350 |
+| Benzin 6 silindır | +150–300 | +300–500 |
 
----
-
-## Dizel Hizmetler
-
-### DPF (Dizel Partikül Filtresi) Çözümleri
-> ⚠ Sadece off-road ve yarış araçları için. Kamuya açık yollarda yasal değildir.
-
-| Hizmet | Açıklama |
-|--------|----------|
-| DPF Off | DPF yazılım devre dışı bırakma |
-| DPF Delete Pipe | DPF borusu değişimi + yazılım |
-| DPF Regeneration Fix | Rejenerasyon sorunlarının çözümü |
-
-### EGR (Egzoz Gaz Resirkülasyonu) Çözümleri
-| Hizmet | Açıklama |
-|--------|----------|
-| EGR Off | EGR yazılım devre dışı bırakma |
-| EGR Blanking + Software | Fiziksel bloke + yazılım |
-| Swirl Flap Removal | Giriş manifold kapakçıkları çözümü |
-
-### AdBlue / SCR Çözümleri
-> ⚠ Sadece off-road ve özel kullanım. Emisyon kurallarına uygunluğu kullanıcı sorumluluğundadır.
-
-| Hizmet | Açıklama |
-|--------|----------|
-| AdBlue Off | AdBlue sistemi yazılım devre dışı |
-| SCR Delete  | SCR katalitik çözüm |
+**Fiyat:** 10.000–25.000 ₺ | 300–750 €
 
 ---
 
-## Özel Hizmetler
+## 🔧 Dizel Özel Hizmetler
 
-| Hizmet | Açıklama |
-|--------|----------|
-| Hız limiti kaldırma | Speed limiter removal |
-| Vmax kaldırma | Top speed limiter removal |
-| Auto Start/Stop devre dışı | Auto start/stop disable |
-| DSG / S-Tronic optimizasyonu | Gearbox remap |
-| Tork güven aralığı genişletme | Torque safety margin removal |
-| Volan kütlesi optimizasyonu | Flywheel mass tuning |
-| Pop & Bang / Crackle map | Egzoz patlaması haritası |
-| Anti-lag sistemi | Anti-lag system activation |
-| Flat-foot shifting | Debriyaj basmadan vites haritası |
-| OPF / GPF çözümü | Benzin partikül filtresi çözümü |
-| Immobilizer çözümü | Immo off (sadece yetkili servis) |
-| VIN değişimi | VIN encoding (yedek ECU) |
+> ⚠️ **Önemli Not:** DPF, AdBlue hizmetleri **yalnızca off-road ve özel kullanım** içindir.
+> Kamuya açık yollarda kullanım ülkenizin emisyon mevzuatına tabidir.
 
----
+### DPF (Dizel Partikül Filtresi)
 
-## Fiyatlandırma
+| Hizmet | Açıklama | Fiyat |
+|--------|----------|-------|
+| DPF Off | Yazılım devre dışı | 2.500–4.500 ₺ |
+| DPF Delete Pipe | Fiziksel boru + yazılım | 3.500–6.000 ₺ |
+| DPF Regeneration Fix | Rejenerasyon sorunu çözümü | 1.500–3.000 ₺ |
 
-> Fiyatlar araç ve ECU modeline göre değişir. Kesin fiyat için iletişime geçin.
+### EGR (Egzoz Gaz Resirkülasyonu)
 
-| Hizmet | Fiyat Aralığı (TL) | Fiyat Aralığı (EUR) |
-|--------|-------------------|---------------------|
-| Stage 1 — Dizel | 3.500–6.000 ₺ | 100–180 € |
-| Stage 1 — Benzin | 3.000–5.500 ₺ | 90–165 € |
-| Stage 2 — Dizel | 5.500–9.000 ₺ | 165–270 € |
-| Stage 2 — Benzin | 5.000–8.500 ₺ | 150–255 € |
-| Stage 3 — Paket | 10.000–25.000 ₺ | 300–750 € |
-| DPF Off | 2.500–4.500 ₺ | 75–135 € |
-| EGR Off | 1.500–3.000 ₺ | 45–90 € |
-| AdBlue Off | 2.000–4.000 ₺ | 60–120 € |
-| Özel Hizmet (tekil) | 1.000–3.000 ₺ | 30–90 € |
-| Özel Hizmet (paket) | 3.000–8.000 ₺ | 90–240 € |
+| Hizmet | Açıklama | Fiyat |
+|--------|----------|-------|
+| EGR Off | Yazılım devre dışı | 1.500–3.000 ₺ |
+| EGR Blanking + Software | Fiziksel bloke + yazılım | 2.000–4.000 ₺ |
+| Swirl Flap Removal | Manifold kapakçık çözümü | 1.500–3.000 ₺ |
 
-**Uzaktan Tuning (Remote Tuning):** OBD kablosu ve yazılım üzerinden yapılabilir.  
-Fiyat listesi için: 📧 tunning.dev.tc@gmail.com
+### AdBlue / SCR
+
+| Hizmet | Açıklama | Fiyat |
+|--------|----------|-------|
+| AdBlue Off | Yazılım devre dışı | 2.000–4.000 ₺ |
+| SCR Delete | Katalitik çözüm | 3.000–5.000 ₺ |
 
 ---
 
-## SSS
+## 🎮 Özel Hizmetler / Custom Services
 
-**S: Stage 1 sonrası araba garantisi bozulur mu?**  
-C: Türkiye'de yasal olarak motor yazılım güncellemesi yetkili servislerce yapılabilir. Garantiye etkisi marka ve modele göre değişir.
-
-**Q: Does Stage 1 void the car warranty?**  
-A: Depends on the manufacturer and country. Many tuners offer ECU clone/backup so the car can be returned to stock before dealership visits.
-
-**S: Uzaktan tuning (remote) nasıl yapılır?**  
-C: OBD portu üzerinden bağlanan kablo ve bilgisayar ile dosya alınır, harita güncellenir ve geri yüklenir. Yaklaşık 1–3 saat sürer.
-
-**S: Stage 1 sonrası akaryakıt tüketimi artar mı?**  
-C: Aynı hız ve sürüş tarzında genellikle değişmez veya hafif düşer. Agresif sürüşte artış yaşanabilir.
-
-**S: ECU yedekleme yapılıyor mu?**  
-C: Evet. Her işlem öncesi orijinal yazılım kaydedilir ve müşteriye verilir.
-
----
-
-## İletişim / Contact
-
-🌐 **Website:** [tunning.dev.tc](https://tunning.dev.tc)  
-📧 **Email:** tunning.dev.tc@gmail.com  
-📍 **Konum:** Türkiye
+| Hizmet | Türkçe | Fiyat |
+|--------|--------|-------|
+| Speed Limiter Off | Hız limiti kaldırma | 500–1.500 ₺ |
+| Vmax Removal | Azami hız sınırı kaldırma | 500–1.500 ₺ |
+| Auto Start/Stop Disable | Otomatik dur/kalk kapatma | 500–1.500 ₺ |
+| DSG / S-Tronic Remap | Şanzıman yazılım güncelleme | 2.000–4.000 ₺ |
+| Pop & Bang Map | Egzoz patlaması haritası | 1.500–3.000 ₺ |
+| Anti-Lag System | Anti-lag sistemi aktivasyonu | 2.000–4.000 ₺ |
+| Flat-Foot Shifting | Debriyaj basmadan vites | 1.000–2.500 ₺ |
+| Launch Control | Hızlı start sistemi | 1.000–2.500 ₺ |
+| OPF / GPF Delete | Benzin partikül filtresi | 2.500–5.000 ₺ |
+| Cold Start Noise Fix | Soğuk start gürültü çözümü | 500–1.500 ₺ |
+| Throttle Response | Gaz tepkisi iyileştirme | 500–1.500 ₺ |
+| Rev Limiter Raise | Devir limiti artırma | 1.000–2.000 ₺ |
 
 ---
 
-### Anahtar Kelimeler / Keywords / SEO
+## 📡 Uzaktan Tuning / Remote Tuning
+
+OBD portu üzerinden uzaktan yazılım güncelleme hizmeti.
+
+**Nasıl çalışır?**
+1. OBD kablosunu satın alın veya kiralayın
+2. Orijinal yazılımı okuyun ve bize gönderin
+3. Özelleştirilmiş haritanızı alın
+4. Aracinize yükleyin
+
+**Desteklenen Protokoller:** OBD2, K-Line, CAN Bus
+
+**Uzaktan Tuning Fiyatları:** Stage 1 uygulamaları için standart fiyatlardan %10–20 daha uygun.
+
+---
+
+## ❓ Sık Sorulan Sorular / FAQ
+
+**S: Stage 1 sonrası araba garantisi bozulur mu?**
+A: Araç yetkili servise gitmeden önce yazılım orijinal haline getirilebilir. Her işlemde yedek alıyoruz.
+
+**S: Uzaktan tuning güvenli mi?**
+A: Evet. Önce orijinal yazılım yedeği alınır, ardından güncelleme yapılır. Sorun yaşanırsa orijinale dönülür.
+
+**S: Stage 1 sonrası akaryakıt tüketimi artar mı?**
+A: Aynı hız ve sürüş tarzında genellikle değişmez. Agresif sürüşte artış yaşanabilir.
+
+**S: ECU yedekleme yapılıyor mu?**
+A: Evet, tüm işlemler öncesi orijinal yazılım kaydedilir ve müşteriye verilir.
+
+**S: Hangi araçlar destekleniyor?**
+A: Desteklenen tüm araçlar için [arac-marka-model-listesi](https://github.com/Ecu-Tuning/arac-marka-model-listesi) reposuna bakın.
+
+**S: OPF / GPF nedir?**
+A: Benzin araçlardaki partikül filtresi. Egzoz akışını kısıtlar, kaldırılması güç artışı sağlar (yalnızca off-road).
+
+---
+
+## 📞 İletişim / Contact
+
+<div align="center">
+
+| | |
+|--|--|
+| 🌐 Website | [tunning.dev.tc](https://tunning.dev.tc) |
+| 📧 E-posta | tunning.dev.tc@gmail.com |
+| 🗄️ Araç Veritabanı | [arac-marka-model-listesi](https://github.com/Ecu-Tuning/arac-marka-model-listesi) |
+
+**Fiyat teklifi için e-posta gönderin, 24 saat içinde yanıt verilir.**
+
+</div>
+
+---
+
+<div align="center">
+
+### 🔑 Anahtar Kelimeler / Keywords
 
 `ecu-tuning` `chip-tuning` `motor-yazilimi` `ecu-remap` `remap-turkey`
-`stage1-tuning` `stage2-tuning` `stage3-tuning` `dizel-tuning` `benzin-tuning`
-`dpf-off` `egr-off` `adblue-off` `vmax-kaldir` `hiz-limiti-kaldir`
-`bosch-edc17` `bosch-med17` `bosch-md1` `bosch-mg1` `denso-tuning`
-`bmw-tuning` `mercedes-tuning` `vw-tuning` `audi-tuning` `ford-tuning`
-`toyota-tuning` `honda-tuning` `launch-control` `pop-bang` `anti-lag`
-`flat-foot-shifting` `dsg-remap` `remote-tuning` `uzaktan-tuning`
-`türkiye-chip-tuning` `istanbul-ecu-tuning` `ankara-chip-tuning`
-`performance-tuning` `horsepower-increase` `torque-increase`
+`stage1` `stage2` `stage3` `dizel-tuning` `benzin-tuning`
+`dpf-off` `egr-off` `adblue-off` `vmax-kaldir` `hiz-limiti`
+`bosch-edc17` `bosch-med17` `bosch-md1` `bmw-tuning` `vw-tuning`
+`mercedes-tuning` `audi-tuning` `ford-tuning` `toyota-tuning`
+`launch-control` `pop-bang` `anti-lag` `flat-foot` `dsg-remap`
+`remote-tuning` `uzaktan-tuning` `istanbul` `ankara` `türkiye`
+`performance` `horsepower` `torque` `automotive-software`
+
+---
+
+**⭐ Beğendiyseniz yıldız vermeyi unutmayın! / Don't forget to star if you found this helpful!**
+
+</div>
